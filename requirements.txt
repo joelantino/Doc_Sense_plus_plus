@@ -1,0 +1,33 @@
+# Core
+streamlit
+pandas
+numpy
+tqdm
+
+# Image Processing & OCR
+opencv-python-headless
+Pillow
+pytesseract
+pdf2image
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+torch
+torchvision
+transformers
+accelerate
+
+# Generative AI & Agents
+langchain
+langchain-community
+langchain-core
+langgraph
+chromadb
+
+# Utilities
+python-dotenv
+tiktoken
+reportlab  # For synthetic PDF generation
+fpdf
